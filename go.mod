@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/adrg/xdg v0.5.3
 	github.com/boumenot/gocover-cobertura v1.5.0
-	github.com/charmbracelet/log v1.0.0
+	github.com/charmbracelet/log v1.0.1
 	github.com/fatih/color v1.19.0
 	github.com/golangci/golangci-lint v1.64.8
 	github.com/segmentio/golines v0.13.0
